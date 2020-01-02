@@ -4,7 +4,7 @@
 #### [Living Lab Method](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Living-Lab-Method)
 #### [Design and IoT-Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Design-and-IoT-Principles)
 
-## Iterartion 1
+## Iteration 1
 #### [[1] Co Creation](Link)
  * [Persona](Link)
  * [Value Proposition Canvas](Link)
