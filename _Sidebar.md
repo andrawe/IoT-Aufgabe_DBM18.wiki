@@ -6,7 +6,7 @@
 
 # Iterartion 1
 ##[[1] Co Creation] (Link)
- ### [Persona](Link)
+ #### [Persona](Link)
  ### [Value Proposition Canvas](Link)
  ### [Value Driver](Link)
  ### [Product Vision Board](Link)
