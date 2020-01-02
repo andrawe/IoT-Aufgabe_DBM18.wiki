@@ -5,41 +5,41 @@
 #### [Design and IoT-Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Design-and-IoT-Principles)
 
 ## Iteration 1
-#### [[1] Co Creation](Link)
- * [Persona](Link)
- * [Value Proposition Canvas](Link)
- * [Value Driver](Link)
- * [Product Vision Board](Link)
- * [Lean Canvas](Link)
- * [Elevator Pitch](Link)
+#### [[1] Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
+ * [Persona](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Persona)
+ * [Value Proposition Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Proposition-Canvas)
+ * [Value Driver](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Driver)
+ * [Product Vision Board](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Product-Vision-Board)
+ * [Lean Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Lean-Canvas)
+ * [Elevator Pitch](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Elevator-Pitch)
 
-#### [[1] Exploration]()
- * [User Story Mapping MVP 1]()
- * [Architecture]()
- * [Communication Behavior]()
- * [Exploration Test Set Up]()
- * [Mock Ups Rubi]()
- * [Mock Ups Brewbot Platform]()
+#### [[1] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
+ * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mappsing-MVP-1)
+ * [Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
+ * [Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Communication-Behavior)
+ * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
+ * [Mock Ups](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups)
+ * [Mock Ups Platform](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups-Platform)
 
-#### [[1] Experimentation]()
-#### [[1] Evaluation]()
+#### [[1] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
+#### [[1] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
 
 ## Iteration 2
- #### [[2] Co-Creation]()
+ #### [[2] Co-Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Co-Creation)
 
-   * [Lean Canvas]()
+   * [Lean Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Lean-Canvas---Iteration-2)
 
-#### [[2] Exploration]()
+#### [[2] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Exploration)
 
-   * [User Story Mapping MVP 2]()
-   * [Architecture]()
-   * [Communication Behavior]()
-   * [Exploration Test Set Up]()
-   * [Mock Ups Rubi]()
-   * [Mock Ups Brewbot Platform]()
+   * [User Story Mapping MVP 2](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mappsing-MVP-2)
+   * [Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture---Iteration-2)
+   * [Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Communication-Behavior---Iteration-2)
+   * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up---Iteration-2)
+   * [Mock Ups](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups---Iteration-2)
+   * [Mock Ups Brewbot Platform](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups-Platform---Iteration-2)
 
-#### [[2] Experimentation]()
-#### [[2] Evaluation]()
+#### [[2] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Experimentation)
+#### [[2] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Evaluation)
 
 ## Video
 ####  [Video](Link)
