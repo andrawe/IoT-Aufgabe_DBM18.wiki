@@ -1,11 +1,11 @@
-# Introduction
+## Introduction
 
-We are students at Herman Hollerith Zentrum (HHZ) in Böblingen and graduating with a masters degree in Digital Business Management. Rubi the Brewbot is a project that came up with our IoT lesson. We got the task to concept a succesful IoT application. Our team does not exist of development engineers or programmers. Therefore we use the Living Lab Method to develop our IoT application.
+We are students at Herman Hollerith Zentrum (HHZ) in Böblingen and graduating with a masters degree in Digital Business Management. We got the task to concept a succesful IoT application for a replicator. Our team does not exist of development engineers or programmers. Therefore we use the Living Lab Method to develop our IoT application.
 
-# Idea
-At the beginning of our project we had a lot of ideas for which we can develop an IoT application. After a brainstorming session we decided to work on an IoT solution for brewing your coffe in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to easy the steps of getting a coffee. For our scenario we chose the BSH (Bosch Smart Home) coffee machine in the building of Herman Hollerith Center. This is how Rubi the Brewbot was born.
+## Idea
 
-# Procedure
+
+## Procedure
 
 We worked with the Living Lab Method consists of four phases:
 
