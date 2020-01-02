@@ -5,10 +5,22 @@
 ### [Design and IoT-Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Design-and-IoT-Principles)
 
 # Iterartion 1
+[[1] Co Creation] ()
  ### [Persona](Link)
+ ### [Value Proposition Canvas] ()
+ ### [Value Driver] ()
+ ### [Product Vision Board] ()
+ ### [Lean Canvas] ()
+ ### [Elevator Pitch] ()
 
 # Iteration 2
-###  [Seiten-Name](Link)
+ ### [User Story Mapping MVP 1] ()
+ ### [Architecture] ()
+ ### [Communication Behavior] ()
+ ### [Exploration Test Set Up] ()
+ ### [Mock Ups Rubi] ()
+ ### [Mock Ups Brewbot Platform] ()
+
 # Video
 ###  [Seiten-Name](Link)
 # Presentation
