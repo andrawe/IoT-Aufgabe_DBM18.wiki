@@ -15,7 +15,7 @@ There are several definitions of an MVP (Minimum Viable Product). Jeff Patton de
 Based on the User Story Map, the minimal range of functions was created. This was defined on the basis of the minimum number of functions that already provide added value. Based on the idea: getting a meal through a replicator experience
 To enable this scope, we need the following functions:
 
-   * Registration in the portal
+   * Registration for platform
    * Create personal profile
    * Find a recipe 
    * Ingredients from fridge 
