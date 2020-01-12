@@ -36,7 +36,7 @@
    * [Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Communication-Behavior---Iteration-2)
    * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up---Iteration-2)
    * [Mock Ups](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups---Iteration-2)
-   * [Mock Ups Brewbot Platform](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups-Platform---Iteration-2)
+   * [Mock Ups Platform](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups-Platform---Iteration-2)
 
 #### [[2] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Experimentation)
 #### [[2] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Evaluation)
