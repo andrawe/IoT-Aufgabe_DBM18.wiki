@@ -28,6 +28,10 @@ Bauer et al. 2013 [Source](https://link.springer.com/chapter/10.1007/978-3-642-4
 The next graphic shows the IoT Architecture with its different layers in the 3 tier architecture:
 
 ![](https://user-images.githubusercontent.com/58443810/72631768-24c33e00-3955-11ea-8ce1-286779427c30.png)
-
 Calihman, 2019 [Source](https://www.netburner.com/learn/architectural-frameworks-in-the-iot-civilization/)
+
+For companies, these two graphs are simplified by Fleisch as follows:
+
+![](https://user-images.githubusercontent.com/58443810/72631832-46242a00-3955-11ea-8e97-e576e4311af4.png)
+
 
