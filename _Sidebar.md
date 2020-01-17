@@ -14,7 +14,7 @@
  * [Elevator Pitch](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Elevator-Pitch)
 
 #### [[1] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
- * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mappsing-MVP-1)
+ * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mapping-MVP-1)
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
  * [Prototype walkthrough](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Communication-Behavior)
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
