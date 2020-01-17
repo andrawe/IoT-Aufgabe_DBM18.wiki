@@ -11,6 +11,7 @@
  * [Value Driver](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Driver)
  * [Product Vision Board](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Product-Vision-Board)
  * [Lean Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Lean-Canvas)
+ * [Business Model Logic]()
  * [Elevator Pitch](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Elevator-Pitch)
 
 #### [[1] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
