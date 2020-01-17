@@ -24,22 +24,6 @@
 #### [[1] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
 #### [[1] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
 
-## Iteration 2
- #### [[2] Co-Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Co-Creation)
-
-   * [Lean Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Lean-Canvas---Iteration-2)
-
-#### [[2] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Exploration)
-
-   * [User Story Mapping MVP 2](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mappsing-MVP-2)
-   * [Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture---Iteration-2)
-   * [Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Communication-Behavior---Iteration-2)
-   * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up---Iteration-2)
-   * [Mock Ups](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups---Iteration-2)
-   * [Mock Ups Platform](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups-Platform---Iteration-2)
-
-#### [[2] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Experimentation)
-#### [[2] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B2%5D-Evaluation)
 
 ## Video
 ####  [Video](Link)
