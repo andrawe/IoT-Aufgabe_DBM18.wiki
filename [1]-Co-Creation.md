@@ -33,7 +33,8 @@ disruptions can be tackled:
 
 ## Table
 
-The Idea in a nutshell:
+## The Idea in a nutshell
+
 The basic idea is to develop a Cookbot by creating an IoT platform which is connected to a
 smart food processor and a smart fridge. The IoT platform can be accessed via a mobile app.
 As we cannot solve all identified media disruptions, we decided to support the user in
