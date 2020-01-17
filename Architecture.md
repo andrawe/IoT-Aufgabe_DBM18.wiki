@@ -29,4 +29,5 @@ The next graphic shows the IoT Architecture with its different layers in the 3 t
 
 ![](https://user-images.githubusercontent.com/58443810/72631768-24c33e00-3955-11ea-8ce1-286779427c30.png)
 
+Calihman, 2019 [Source](https://www.netburner.com/learn/architectural-frameworks-in-the-iot-civilization/)
 
