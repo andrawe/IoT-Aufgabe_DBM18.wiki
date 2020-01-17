@@ -20,4 +20,13 @@ IoT architecture comprises a collection follows of:
 * business layers 
 * IoT protocols
 
-Because of the wide domain of internet objects, there is no single consensus on IoT architecture, which is universally agreed. 
+Because of the wide domain of internet objects, there is no single consensus on IoT architecture, which is universally agreed. The following graphic shows a reference architecture according to Bauer.
+
+![](https://user-images.githubusercontent.com/58443810/72631710-05c4ac00-3955-11ea-8ae1-b1b0addf5f13.png)
+Bauer et al. 2013 [Source](https://link.springer.com/chapter/10.1007/978-3-642-40403-0_7)
+
+The next graphic shows the IoT Architecture with its different layers in the 3 tier architecture:
+
+![](https://user-images.githubusercontent.com/58443810/72631768-24c33e00-3955-11ea-8ce1-286779427c30.png)
+
+
