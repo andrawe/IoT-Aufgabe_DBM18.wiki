@@ -1,10 +1,2 @@
-The team consists of the following 6 team members:
 
-
-## Responsibilities:
- * Theresa Abb 
- * Frida Almogabar
- * Eileen Boerner
- * Kristina Dreher
- * Lisa Günther
- * Andra Weirich 
+![](https://drive.google.com/drive/folders/1nsg6RmYQPAsSJ1PvKqv1-n61LdKQ8xH4)
