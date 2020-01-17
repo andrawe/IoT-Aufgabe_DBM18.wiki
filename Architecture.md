@@ -34,4 +34,8 @@ For companies, these two graphs are simplified by Fleisch as follows:
 
 ![](https://user-images.githubusercontent.com/58443810/72631832-46242a00-3955-11ea-8e97-e576e4311af4.png)
 
+IoT Communication Protocols 
 
+The following protocols can be used for IoT communication:
+![](https://user-images.githubusercontent.com/58443810/72631802-33a9f080-3955-11ea-951a-70844b25dfce.png)
+Educba [Source](https://www.educba.com/iot-communication-protocol/)
