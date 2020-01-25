@@ -1,1 +1,3 @@
-**
+In order to conduct the Experimentation phase with our MVP, we created a test scenario. The goal is to discover potential strengths and weaknesses of our product and subsequently confirm or deny our hypothesis, which are described in the Experimentation phase. The focus of our test scenario is to prove the added value which our IoT solution delivers to our users and to ensure our IoT solution addresses as many media disruptions in the cooking process as possible.
+
+_**The Test Set-up has to be defined when the mock-ups and the MVP are ready.**_
