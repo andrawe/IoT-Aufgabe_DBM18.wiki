@@ -2,7 +2,7 @@
 #### [IoT-Project overview](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Project-Overview)
 #### [Oranization](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Organization)
 #### [Living Lab Method](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Living-Lab-Method)
-#### [Design and IoT-Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Design-and-IoT-Principles)
+#### [IoT Design Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles)
 
 ## Iteration 1
 #### [[1] Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
@@ -11,7 +11,7 @@
  * [Value Driver](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Driver)
  * [Product Vision Board](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Product-Vision-Board)
  * [Lean Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Lean-Canvas)
- * [Business Model Logic]()
+ * [Business Model Logic](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Business-Model-Logic)
  * [Elevator Pitch](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Elevator-Pitch)
 
 #### [[1] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
