@@ -30,5 +30,5 @@ The users were asked to write down the following information about the usage of 
 
 Additionally, the users were asked to complete the following questionnaire in order to test the perception of the added value at the end of the test phase:
 
-Questionnaire:
-
+**Questionnaire:**
+<img width="639" alt="Screenshot 2020-01-25 at 13 35 11" src="https://user-images.githubusercontent.com/59762846/73121178-a6c7ee00-3f77-11ea-942c-ca75b567e905.png">
