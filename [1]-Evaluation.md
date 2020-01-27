@@ -3,15 +3,15 @@ In the Evaluation phase we want to describe possible results from the Experiment
 ## Validation
 
 **Hypotheses 1:**
-_The Cookbot helps users to save time during the cooking process. We know we are right when 70% of the interviewed users confirm this._
+_The Coome helps users to save time during the cooking process the critical mass is being 70%. The hypothesis is confirmed when 70% of the interviewed users agree with this._
 This hypotheses has been confirmed/not confirmed...
 
 **Hypotheses 2:**
-_Users are eating a more balanced and healthier diet when using the Cookbot regularly. We know we are right when 70% of the interviewed users confirm this statement._
+_Users are eating a more balanced and healthier diet when using the Coome regularly. The hypothesis is confirmed when 70% of the interviewed users agree with this._
 This hypotheses has been confirmed/not confirmed...
 
 **Hypotheses 3:**
-_The Cookbot motivates people to eat at home more often rather than going to a fast food restaurant. We know we are right when 50% of the interviewed users confirm this._
+_The Coome motivates people to eat at home more often rather than going to a fast food restaurant. The hypothesis is confirmed when 50% of the interviewed users agree with this._
 This hypotheses has been confirmed/not confirmed...
 
 
