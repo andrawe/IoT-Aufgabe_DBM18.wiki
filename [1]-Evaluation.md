@@ -1,4 +1,4 @@
-In the Evaluation phase we want to describe possible results from the Experimentation phase and how we can recognize them in the data. At the end of the first iteration, the results of the experimentation phase are evaluated and the hypotheses previously formulated are validated. Identified problems are carried into the next iteration.
+In the Evaluation phase we want to describe possible results from the Experimentation phase. At the end of the first iteration, the results of the experimentation phase are evaluated and the hypotheses previously formulated are validated. Identified problems are carried into the next iteration.
 
 ## Validation
 
