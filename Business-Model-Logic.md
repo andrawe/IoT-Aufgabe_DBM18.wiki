@@ -14,9 +14,9 @@ The interpretation of the formula is as following:
 
 **On the manufacturing side** the items (“things”) by itself, without technology are have limited applicability. In our case, the food processor as such is already an upgrading from old-fashion cooking, by simplifying the cooking process. Nevertheless, the extra step is to add the IT, which consists of sensor/actor, connectivity and analytics. In our Coome example this involves a built-in computer in the food processor and a smart fridge enabling image recognition and of course the required IoT platform.
 
-**On the customer side** this value is experienced as benefits from the physical product and the digital services associated with it. With the implementation of the IT the “things” the digital service is enable.
+**On the customer side** this value is experienced as benefits from the physical product and the digital services associated with it. With the implementation of the IT the “things” the digital service is enabled.
 
-In the middle we have an IoT platform Coome®) which provides diverse services:
+In the middle we have an IoT platform Coome® which provides diverse services:
 
 The Cooking Services involves recipes and inspiration. Besides, it simplifies the cooking process by showing a cooking guide step by step.  
 
