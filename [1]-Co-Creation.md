@@ -35,30 +35,13 @@ disruptions can be tackled:
 
 ## The Idea in a nutshell
 
-The basic idea is to develop a Cookbot by creating an IoT platform which is connected to a
-smart food processor and a smart fridge. The IoT platform can be accessed via a mobile app.
-As we cannot solve all identified media disruptions, we decided to support the user in
-overcoming the remaining media disruptions. To achieve this, the digital assistant Alexa is
-also connected to the IoT platform. Alexa reminds the user to choose a recipe based on
-recommendations every morning.
-Additionally to the actual cooking process, the user can activate the automatic food supply
-function on the IoT platform. If this function is activated, the IoT platform writes a digital
-shopping list (based on the food supplies that are in the fridge already), with all ingredients
-required for the chosen recipe, and transfers it to a cooperating supermarket. The
-supermarket delivers the supplies. Still, the user has to accept the delivery and put the food
-into the fridge. At the moment the Cookbot can only cook one-pot dishes or dishes where all
-ingredients have the same cooking time.
+The basic idea is to develop a Cookbot called "Coomen" by creating an IoT platform. The platform is connected to a
+smart cooking machine and a smart fridge. The IoT platform can be accessed via a mobile app.
+As we cannot solve all identified media disruptions, we decided to support the user to overcoming the remaining media disruptions. 
+Additionally to the actual cooking process, the user can activate automatic food supply function on the IoT platform. If this function is activated, the IoT platform writes a digital shopping list (based on the food supplies that are in the fridge already), with all ingredients required for the chosen recipe, and transfers it to a cooperating supermarket. The supermarket delivers the supplies. Still, the user has to accept the delivery and put the food into the fridge. At the moment the Coome can only cook one-pot dishes or dishes where all ingredients have the same cooking time.
 
-When the user has told Alexa which meal he/she would like to eat for dinner, the IoT
-platform starts the cooking preparations. Alexa asks the user to take all required ingredients
-out of the fridge, open them and put them into the food processor. Afterwards the user can
-tell Alexa when the meal is supposed to be ready in the evening. The user can now go to
-work without worrying about cooking and what to eat when coming back after a long day of
-work.
-The Cookbot automatically realizes when it is time to start the actual cooking process
-(depending on the time to be ready requested by the user and the time the meal needs to
-cook). The Cookbot cooks, slices and churns until the meal is ready. The user is notified via
-the app on his/her mobile device when the Cookbot starts to cook and reminds the user
-when to be home for dinner. When the meal is ready to eat, the Cookbot sends another
-notification to the user’s smartphone app.
+
+
+When the user has choosen a meal he/she would like to eat for dinner, the IoT platform starts the cooking preparations. Coome asks the user to take all required ingredients out of the fridge, open them and put them into the Coome. Afterwards the user can set when the meal is supposed to be ready in the evening. The user can now go to work without worrying about cooking and what to eat when coming back after a long day of work.
+The Coome automatically realizes when it is time to start the actual cooking process (depending on the time to be ready requested by the user and the time the meal needs to cook). The Coome cooks, slices and churns until the meal is ready. The user is notified via the app on his/her mobile device when the Coome starts to cook and reminds the user when to be home for dinner. When the meal is ready to eat, the Coome sends another notification to the user’s smartphone app.
 Dinner is ready!
