@@ -36,9 +36,10 @@ The next graphic shows the IoT Architecture with its different layers in the 3 t
 Calihman, 2019 [Source](https://www.netburner.com/learn/architectural-frameworks-in-the-iot-civilization/)
 
 For companies, these two graphs are simplified by Fleisch as follows:
-
+Fleisch et al (2015) developed an IoT Stack for companies which helps to identify the value-creation layers in an IoT application. The IoT Stack developed by Fleisch et al (2015) consists of 5 Layers:
 
 ![vereinfacht für unternehmen](https://user-images.githubusercontent.com/58443810/72635070-3825d780-395c-11ea-91b0-144686c15b70.png)
+
 
 # IoT Communication Protocols 
 
