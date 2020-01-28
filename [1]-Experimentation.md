@@ -32,4 +32,4 @@ The users were asked to write down the following information about the usage of 
 Additionally, the users were asked to complete the following questionnaire in order to test the perception of the added value at the end of the test phase:
 
 **Questionnaire:**
-![Screenshot 2020-01-27 at 16 41 56](https://user-images.githubusercontent.com/59762846/73189056-0f53ce00-4124-11ea-97bc-353b2ca24482.png)
+![Slide51](https://user-images.githubusercontent.com/59762846/73261414-50072200-41cc-11ea-94ba-c8dce2534a5f.png)
