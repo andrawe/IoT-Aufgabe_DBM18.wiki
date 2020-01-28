@@ -10,8 +10,7 @@ We are students at Herman Hollerith Zentrum (HHZ) in Böblingen graduating with 
 
 We worked with the Living Lab Method consisting of four phases:
 
-* Co-Creation
+* ![Co-Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
 * Exploration
 * Experimentation
 * Evaluation
-In total we run two iterations. In each iteration we show the architecture of our mock up and explain the communication behavior. Finally, we produce an explainer video with focus on the Exploration phase as well as create a short presentation of the project.
