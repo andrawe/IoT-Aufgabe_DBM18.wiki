@@ -11,6 +11,6 @@ We are students at Herman Hollerith Zentrum (HHZ) in Böblingen graduating with 
 We worked with the Living Lab Method consisting of four phases:
 
 * [Co-Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
-* Exploration
-* Experimentation
-* Evaluation
+* [Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
+* [Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
+* [Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
