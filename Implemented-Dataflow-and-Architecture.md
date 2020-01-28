@@ -5,7 +5,7 @@ In order to apply the 4-tier architecture, the data flow was first mapped. By ma
 
 ## 4 -Tier architecture
 
-This 4 -Tier architecture has been applied to our IoT platform as follows.
+This 4 - Tier architecture has been applied to our IoT platform as follows.
 
 
 ![IoT Architecture](https://user-images.githubusercontent.com/58443810/73267070-92366080-41d8-11ea-9dc3-7d299fd786a3.png)
