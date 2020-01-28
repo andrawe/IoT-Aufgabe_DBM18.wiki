@@ -3,6 +3,9 @@ In order to apply the 4-tier architecture, the data flow was first mapped. By ma
 ## Dataflow
 ![Data Flow](https://user-images.githubusercontent.com/58443810/73267162-bdb94b00-41d8-11ea-8b71-b6d3613b495a.png)
 
+For the Cloud, the IBM product   is being considered.   The IBM Cloud allows you to use the Watson IoT Platform. This is based on the Platform as a Service (PaaS) principle. Devices, gateways and networks can be connected with this product and the data can be managed, backed up and evaluated. This is sufficient for this solution.  In addition, the product also offers advantages such as:the power of cognitive to understand current conditions and trends, comprehend unstructured data from videos and images, and extract unstructured textual data for insights or  keep your IoT secure with manage risks and gather insights across your entire IoT landscape, using dashboards and sophisticated alerts to monitor devices, apps, and connections.
+
+
 ## 4 - Tier architecture
 
 This 4 - Tier architecture has been applied to our IoT platform as follows.
@@ -18,3 +21,4 @@ This is followed by the **Network Layer**. This layer is responsible for communi
 This transfer takes place via the middleware - here called **Middleware Layer**. This layer is designed to mediate between applications in such a way that the complexity of these applications and their infrastructure is hidden. For this use case, this means that it is the platform itself. A middleware concept is divided into the three areas of application, service and platform. In this case, the app is seen on the mobile phone or the food processor. They use the services provided by the devices themselves connected via our platform. 
 
 Finally, the **Application Layer** follows. Its job is to provide application services with appropriate data structures and logs. This is represented by the COOME app.
+
