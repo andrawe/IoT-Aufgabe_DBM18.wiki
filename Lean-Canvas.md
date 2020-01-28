@@ -1,1 +1,1 @@
-![Lean Canvas](https://user-images.githubusercontent.com/58443810/72638792-8212bb80-3964-11ea-9900-e0c148f067da.png)
+![Slide27](https://user-images.githubusercontent.com/59762846/73259983-3e704b00-41c9-11ea-9eff-ceafb0c82c4a.png)
