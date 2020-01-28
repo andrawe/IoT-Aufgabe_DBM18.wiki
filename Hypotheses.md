@@ -1,3 +1,4 @@
+**The hypotheses for our experimentation phase are:**
 
 1. COOME helps users to save time during the cooking process the critical mass is being 70%. The hypothesis is confirmed when 70% of the interviewed users agree with this.
 2. Users are eating a more balanced and healthier diet when using COOME regularly. The hypothesis is confirmed when 70% of the interviewed users agree with this.
