@@ -5,7 +5,7 @@
 #### [IoT Design Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles)
 
 ## Iteration 1
-#### [Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Co-Creation)
+#### [Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
  * [Persona](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Persona)
  * [Value Proposition Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Proposition-Canvas)
  * [Value Driver](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Driver)
@@ -17,7 +17,7 @@
 #### [Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
  * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mapping-MVP-1)
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
- * [Prototype walkthrough](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Prototype-walkthrough)
+ * [Implemented Dataflow and Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Implemented-Dataflow-and-Architecture)
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
  * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Up)
 
