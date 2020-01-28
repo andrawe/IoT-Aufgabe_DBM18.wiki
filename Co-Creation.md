@@ -1,4 +1,4 @@
-In the Co-Creation phase the focus switches from the business strategy towards the customer experience. Co-Creation contains a analysis of the fundamental problems, the needs of the users and the current market conditions. In our project common methods where used in order to gain these insights. 
+In the Co-Creation phase the focus switches from the business strategy towards the customer experience. Co-Creation contains an analysis of the fundamental problems, the needs of the users and the current market conditions. In our project common methods where used in order to gain these insights. 
 
 ***
 
