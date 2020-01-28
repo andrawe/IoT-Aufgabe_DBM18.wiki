@@ -1,1 +1,8 @@
 In the exploration phase the refined idea shall be tested for practicability and feasibility. To find out whether or not the chosen solution can work, a first test is performed with an early prototype, often created by using methods like rapid prototyping or fake mock-ups. After conducting the test, the exploration results are analyzed and conclusions are drawn.
+
+* User Story Mapping MVP 1
+* Architecture and Communication Behavior
+* Prototype walkthrough
+* Exploration Test Set Up
+* Mock Ups
+* Mock Ups Platform
