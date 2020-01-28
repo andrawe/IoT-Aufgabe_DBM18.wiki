@@ -3,7 +3,7 @@ In order to develop the persona profiles we collected the main user pain points 
 ## Pain Points
 
 The following graphic shows the identified pain points:
-![Slide11](https://user-images.githubusercontent.com/59762846/73281351-22cc6b00-41f0-11ea-94b7-375ec23b1040.png)
+![Pain Points](https://user-images.githubusercontent.com/59762846/73289992-eacc2480-41fd-11ea-908a-f02d840a350a.jpg)
 
 ## User Needs
 
