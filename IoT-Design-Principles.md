@@ -4,4 +4,4 @@ As a consequence, “the Internet of Things makes computing truly ubiquitous”.
 
 ## Design Principles:
 Through IoT solutions existing behavior can be transferred to computer systems. Therefore, the technology is supposed to react and interact similarly to human users and can, to a certain extent, imitate the user’s behavior. Which degree of interaction with the human user an IoT solution preserves, can be decided with the **IoT Design Principles**:
-![Slide50](https://user-images.githubusercontent.com/59762846/73259265-acb40e00-41c7-11ea-8d26-a62b489849ee.png)
+![IoT-Prin-01](https://user-images.githubusercontent.com/59762846/73267942-4d132e00-41da-11ea-9fec-78f6d54507c1.png)
