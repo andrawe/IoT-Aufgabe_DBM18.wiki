@@ -5,13 +5,14 @@ The Living Lab Method includes the innovation and the research aspect in one met
 ![Living Lab](https://user-images.githubusercontent.com/59762846/73259000-25ff3100-41c7-11ea-97e5-32bb2cf6b1ef.PNG)
 
 ## Co-Creation
-The first phase consists of three sub-phases of analysis (problems, needs and market analysis), ideation and co-design with users and other stakeholders. This can include tools like brainstorming sessions, focus groups or interviews and questionnaires. Further tools can be used to build a clear picture (Personas, Canvas Methods...). After ranking or filtering the ideas, a promising idea is chosen.
+
+The first phase is the Co-Creation phase. This phase includes the analysis (problems, pain points, needs, value proposition, value driver of/for the customers), as well as ideation and co-design with users and other stakeholders. One can make use of many different instruments, such as focus groups, brainstorming sessions, interviews and questionnaires. Further representation tools can be used such as lean canvas and the elevator pitch.
 
 ## Exploration
-In the second phase the task is to find out whether the idea can work. The main tool used is prototyping. With prototypes, products or services can be simulated and it is easier to explain these to the research team and other stakeholders. For this, rapid prototyping or fake mock-ups can be used.
+The second phase of the Living Lab Method is the Exploration phase, in which the main focus is on finding an idea that can work. Prototyping can be displayed with different tools such as User Story Mapping and a MVP. Once the architecture and communication behaviour, as well as the implemented dataflow is designed, the exploration Test Set Up and fake Mock-Up can be constructed. 
 
 ## Experimentation
-After the insight that the prototype can work, the third step is to test the idea. For this, testbeds and trials or ethnographic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services. For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
+In the Experimentation phase the idea will be tested. For this, hypotheses are constructed, that need to be tested and then confirmed. By conducting various user tests, data is collected, that are later in the next phase used to validate the hypotheses. 
 
 ## Evaluation
-The feedback of the experimenation phase is the base for the evaluation phase that allows for improvements in product, service or environment. In the evaluation phase data can be analyzed, hypotheses can be validated and conclusions can be made. For this, professional and expert evaluations or focus groups can be used. Identified issues go to the next iteration.
+The last phase of the Living Lab Method is the Evaluation phase. The collected data will be analysed to validate the hypotheses. That process allows for improvement in the concept, product, service, and environment. The conclusions that are drawn from the analysed data, which might be identified issues, can be used for further iterations.
