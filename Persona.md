@@ -1,9 +1,14 @@
-# User Needs
+## Pain Points
 
-The following graph shows the users' need statements:
+The following graphic shows the identified pain points:
+![Slide11](https://user-images.githubusercontent.com/59762846/73281351-22cc6b00-41f0-11ea-94b7-375ec23b1040.png)
+
+## User Needs
+
+The following graphic shows the users' need statements:
 ![Slide13](https://user-images.githubusercontent.com/59762846/73260763-dcb0e080-41ca-11ea-997c-59535c040b04.png)
 
-# Persona
+## Persona
 
 Personas are a powerful technique to capture our knowledge about the users and customers of a product. But
 some persona descriptions are too detailed and bloated; others lack important information. Roman’s persona
