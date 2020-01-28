@@ -2,7 +2,7 @@ Before we started testing the COOME-concept, we developed mock-ups for the simul
 
 The COOME testing scenario covers two user interfaces who have to be presented.
 
-# 01 |
+## 01 |
 First the COOME-app for the smartphone enables the user to have access to the COOME platform at any time. The platform offers personalized food inspirations, helps creating a shopping list with items you need while considering what you already have in the fridge, takes over the grocery shopping process and minimizes necessary recipes steps to a minimum.
 
 The mockup of the homescreen of a smartphone shows, how the app establishes itself easily in everyday life. The smarthone app also sends reminders and updates for the current status concerning grocery orders and cooking processes. 
@@ -13,7 +13,7 @@ The mockups of the app itself show, how the user gets offered different personal
 
 ![Slide45](https://user-images.githubusercontent.com/59762846/73261004-79737e00-41cb-11ea-8921-00e2bdaaa204.png)
 
-# 02 | 
+## 02 | 
 The COOME-App for the food processor enables an easy cooking process for the user. The food processor shows which ingredient need to be placed next into the pot. Based on the weight, the next step from the recipe instruction is being displayed.
 
 The mockup of the food processor shows an exemplary layout of the necessary cooking steps the user has to do as well as the finishing screen, when the cooking process has ended at the agreed time.
