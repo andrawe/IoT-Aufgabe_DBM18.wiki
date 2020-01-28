@@ -4,7 +4,7 @@ _“The vision plays an important role in bringing a new product to life: It act
 
 ![Slide23(1)](https://user-images.githubusercontent.com/59762846/73282262-958a1600-41f1-11ea-9b41-cf631f82a215.png)
 
-### COOME Vision Board:
+## COOME Vision Board:
 The Product Vision Board is a tool that helps capture the vision and product strategy to put the sometimes challenging activity of describing your vision and product strategy into words.
 
 ![Vision Board](https://user-images.githubusercontent.com/59762846/73259881-06690800-41c9-11ea-9ebc-d66eba755f04.png)
