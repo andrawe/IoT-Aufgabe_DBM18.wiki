@@ -1,6 +1,6 @@
 The Living Lab is a method that focuses on a systematic user-centered research approach for creating and exploring new ideas. The method is about participants testing and experiencing the innovations in a realistic environment as well as involving stakeholders and designers in this phase. All participants are part of the exploration, experimentation and evaluation aspects. This Living Lab Method enables the team to improve the original idea as well as add value to the created product, services and applications.
 The aim is to track user relations and experiences towards IoT applications, their products and services in their everyday life in order to generate insights for the future. The integration of the users is essential. The generated considerations and requirements during this method helps to save money because no unnecessary features are developed. This phase makes it possible to stop the process early and on time before spending a lot of money. 
-The Living Lab Method includes the innovation and the research aspect in one method.The Living Lab Method consists of the following phases:
+The Living Lab Method includes the innovation and the research aspect in one method. The Living Lab Method consists of the following phases:
 
 ![Living Lab](https://user-images.githubusercontent.com/59762846/73259000-25ff3100-41c7-11ea-97e5-32bb2cf6b1ef.PNG)
 
