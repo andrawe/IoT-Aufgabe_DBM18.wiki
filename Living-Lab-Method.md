@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/40005434/41202191-bea95102-6cc5-11e8-9563-2520246815f4.PNG)
+![Living Lab](https://user-images.githubusercontent.com/59762846/73259000-25ff3100-41c7-11ea-97e5-32bb2cf6b1ef.PNG)
 
 The Living Lab is a systematic user-centered research method for developing and exploring new ideas. It takes place in innovation environments where participants are embedded within real life situations and environments. The fundamental concept is that not only users but also other stakeholders e.g. partners and designers participate directly in the co-creation phase. The aim is to gain direct access to users' ideas, experiences and knowledge based on their daily needs and desires related to IoT applications, products and services. They also participate in exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases. Living Labs enable research groups to improve and create value in products, services or IoT applications.
 
