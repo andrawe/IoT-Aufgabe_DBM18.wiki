@@ -7,8 +7,8 @@ The functionalities of the Smart Object are as follows:
 1.    Real-time data collection within operational processes
 2.    Decentralized information processing and decision-making
 3.    Performing complete business processes on your own
-This allows various added value sines to be created, such as supporting people with intuitive devices and novel cyberphysical services or providing additional information about processes at shorter intervals through digital data processing.
-IoT Architektur
+This allows various added value sines to be created, such as supporting people with intuitive devices and novel cyber physical services or providing additional information about processes at shorter intervals through digital data processing.
+
 IoT architecture comprises a collection follows of:
 * physical objects
 * sensors
@@ -20,7 +20,7 @@ IoT architecture comprises a collection follows of:
 * business layers
 * IoT protocols
 
-In this use case, the **food processor, fridge, platform, mobiel phone** and **Wlan** are available as  Smart Objects.
+In this use case, the **food processor, smart fridge, platform, mobile phone** and **WIFI** are available as  Smart Objects.
  
 
 # IoT Architecture
@@ -49,7 +49,7 @@ To present the IoT architecture overall, the theoretical basics of protocols for
 Educba [Source](https://www.educba.com/iot-communication-protocol/)
 
 **Communication protocols:**
-is an agreement under which the data transfer between two or more parties takes place.
+are an agreement under which the data transfer between two or more parties takes place.
 
 **WI-FI**
 allows you to connect your devices (e.g. laptops & smartphones) to the Internet without cables
