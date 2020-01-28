@@ -22,6 +22,7 @@
  * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups)
 
 #### [[1] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
+ * [Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/_new)
 #### [[1] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
 
 
