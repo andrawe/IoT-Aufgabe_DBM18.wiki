@@ -1,3 +1,30 @@
+# Brainstorming for a product idea
+The main goal of our IoT solution is to overcome as many media disruptions as possible during the cooking process. We want to create a “replicator feeling” by integrating smart cooking devices in an IoT solution that lets the user not recognize the actual cooking process. To be able to decide which media disruptions need to be tackled first, we had a brainstorming session on media disruptions during the cooking process which bother the team members the most.
+
+## Media disruptions:
+
+* Finding good recipes
+* Inspiration for new meals
+* Write a shopping list
+* Remembering what the fridge still contains
+* Shopping in the supermarket
+* Follow the the steps in the recipe during cooking (When happens what, timing, etc.)
+* Preparing the ingredients
+* Preparing the cooking process (preheat the oven)
+* Time lag between coming home and eating
+* Washing-up & tidying up
+* Media disruption with delivery service: time lag between ordering food and actually eating the food
+
+In order to overcome as many of the collected media disruptions as possible, we had another brainstorming session for solution ideas:
+
+![Slide52](https://user-images.githubusercontent.com/59762846/73260221-c48c9180-41c9-11ea-8380-38a5d7cce6ea.png)
+
+By implementing the checked solution ideas to a IoT platform many of the identified media disruptions can be tackled:
+
+![Slide53](https://user-images.githubusercontent.com/59762846/73260281-e4bc5080-41c9-11ea-80ac-790cdd85ebbf.png)
+
+## Business Model
+
 In the Internet of things digital business model patterns and business models from the non-
 digital world build a hybrid construct for “bridging the gap” between the world wide web an
 the real world. According to Fleisch (2015) the logic of IoT business models can be described
