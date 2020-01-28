@@ -1,5 +1,6 @@
 In order to apply the 4-tier architecture, the data flow was first mapped. By mapping the data flow, the transfer of data from a measuring instrument to a memory or an evaluation device is understood without manual activity. 
 
+## Dataflow
 ![Data Flow](https://user-images.githubusercontent.com/58443810/73267162-bdb94b00-41d8-11ea-8b71-b6d3613b495a.png)
 
 This 4 -Tier- architecture has been applied to our IoT platform as follows.
