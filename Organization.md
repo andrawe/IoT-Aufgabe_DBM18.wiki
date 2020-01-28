@@ -8,6 +8,9 @@ We as the COOME-Team brainstormed ideas, developed a concept and a prototype  in
 
 ## Tools & Equipment
 **Dokumentation tools:** Microsoft Office (Word, PowerPoint), Google Drive Notes
-**Video: **Smartphone camera, smartphone microphone
+
+**Video:** Smartphone camera, smartphone microphone
+
 **Prototype:** Sketch, iMovie
+
 **Collaboration:** Google Drive, Github
