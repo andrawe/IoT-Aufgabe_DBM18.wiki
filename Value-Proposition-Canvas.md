@@ -7,4 +7,4 @@ It is a detailed look at the relationship between the two main parts of the Busi
 
 customer segments and value propositions.
 
-![VPC](https://user-images.githubusercontent.com/58443810/72638268-622ec800-3963-11ea-917d-6f39175c042f.png)
+![Slide19](https://user-images.githubusercontent.com/59762846/73259561-58f5f480-41c8-11ea-9321-a1d2e3d1dd80.png)
