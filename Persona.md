@@ -1,3 +1,5 @@
+In order to develop the persona profiles we collected the main user pain points and identified user needs. The personas are derived as a result.
+
 ## Pain Points
 
 The following graphic shows the identified pain points:
