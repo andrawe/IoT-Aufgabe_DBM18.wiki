@@ -17,7 +17,7 @@
 #### [[1] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
  * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mapping-MVP-1)
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
- * [Prototype walkthrough](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Communication-Behavior)
+ * [Prototype walkthrough](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Prototype-walkthrough)
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
  * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups)
 
