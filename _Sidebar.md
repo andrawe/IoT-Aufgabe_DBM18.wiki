@@ -2,7 +2,7 @@
 #### [IoT-Project overview](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki)
 #### [Organization](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Organization)
 #### [Living Lab Method](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Living-Lab-Method)
-#### [IoT Concepts (Embedded + Design Principles)](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Concepts-(Embedded---Design-Principles))
+#### [IoT Concepts (Embedded & Design Principles)](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Concepts-(Embedded-&-Design-Principles))
 
 ## Iteration 1
 #### [Co-Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Co-Creation)
