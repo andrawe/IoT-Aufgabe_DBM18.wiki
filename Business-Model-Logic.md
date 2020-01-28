@@ -35,7 +35,7 @@ following formula:
 
 In the process, various physical and digital properties are expressed. The value of an IoT solution arises from the combination of a classic product that was not linked to the Internet in the past and is refined with IT. The customer benefits from the physical product and the associated digital services. The formula was applied to our Coome:
 
-![BusinessModelLogic](https://user-images.githubusercontent.com/59762846/73189694-20e9a580-4125-11ea-8f2f-b66694b114fd.png)
+![Slide29](https://user-images.githubusercontent.com/59762846/73260414-23520b00-41ca-11ea-9d15-3a7f2ac4e1e3.png)
 
 The interpretation of the formula is as following: 
 
