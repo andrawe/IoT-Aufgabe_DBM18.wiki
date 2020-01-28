@@ -14,7 +14,7 @@
  * [Business Model Logic](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Business-Model-Logic)
  * [Elevator Pitch](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Elevator-Pitch)
 
-#### [Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
+#### [Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration)
  * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mapping-MVP-1)
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
  * [Implemented Dataflow and Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Implemented-Dataflow-and-Architecture)
