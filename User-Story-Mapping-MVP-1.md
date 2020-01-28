@@ -2,7 +2,7 @@
 
 User Story Mapping is a method for software development. The basic idea is to develop the product along the customer's journey. Furthermore, this method helps the whole team to get a better and common understanding of the process and the product. Furthermore, story mapping also helps to avoid the risk of developing a product that has no value for the user. In the first step we created a user story. In the second step we thought about the user stories that we implement along the story.
 
-![MVP](https://user-images.githubusercontent.com/58443810/72642005-b63daa80-396b-11ea-800b-7b1a9111e444.png)
+![User_Story_Coome](https://user-images.githubusercontent.com/59762846/73267725-e7bf3d00-41d9-11ea-9e06-090a308bb170.png)
 
 ## Definition MVP
 
