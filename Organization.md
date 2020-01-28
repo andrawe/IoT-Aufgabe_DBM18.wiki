@@ -1,4 +1,4 @@
-Team# 
+# Team 
 This page reveales the team structure for the project. It’s a transparent communication towards the responsibilities and the used tools as well as the equipment.
 
 ## Responsibilities
