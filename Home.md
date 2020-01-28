@@ -4,7 +4,7 @@ We are students at Herman Hollerith Zentrum (HHZ) in Böblingen graduating with 
 
 ## Idea
 
-![00_Synopsis](https://user-images.githubusercontent.com/59762846/73210385-75534c00-414a-11ea-82a4-f79da8229562.png)
+![Slide8](https://user-images.githubusercontent.com/59762846/73258338-c81e1980-41c5-11ea-905b-0f150bffcdc4.png)
 
 ## Procedure
 
