@@ -15,7 +15,7 @@ We decided analyse the App and various key performance indicators of it. Additio
 * Are there any disruptions in using the App? At which stage might the process be cancelled?
 * What recipes are chosen? What recipes are searched for(liked, saved, etc.)?
 
-**b. Usage recording of users: **
+**b. Usage recording of users:**
 
 The users were asked to record the following information about the usage of the COOME:
 * Frequency: How often is COOME used (during the day/times per week)?
@@ -23,7 +23,7 @@ The users were asked to record the following information about the usage of the 
 * Duration: How long does the cooking process with COOME last on average?
 * User Interaction: How often does the user interact with COOME during the cooking process?
 
-**c. Questionnaire: **
+**c. Questionnaire:**
 
 Additionally, the users were asked to complete the following questionnaire in order to test the perception of the added value at the end of the test phase
 
