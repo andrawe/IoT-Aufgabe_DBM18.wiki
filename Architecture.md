@@ -29,11 +29,12 @@ Because of the wide domain of internet objects, there is no single consensus on 
 
 Bauer et al. 2013 [Source](https://link.springer.com/chapter/10.1007/978-3-642-40403-0_7)
 
-The next graphic shows the IoT Architecture with its different layers in the 3 tier architecture:
+The next graphic shows the IoT Architecture with its different layers in the 4 tier architecture:
 
 ![4-Tier-Architecture](https://user-images.githubusercontent.com/58443810/73257943-f818ed00-41c4-11ea-8936-de4a0cc9764a.png)
 
 Burhan et al. 2018 [Source](https://www.mdpi.com/1424-8220/18/9/2796/htm)
+
 
 For companies, these two graphs are simplified by Fleisch as follows:
 Fleisch et al (2015) developed an IoT Stack for companies which helps to identify the value-creation layers in an IoT application. The IoT Stack developed by Fleisch et al (2015) consists of 5 Layers:
