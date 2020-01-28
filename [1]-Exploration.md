@@ -2,5 +2,9 @@ In the exploration phase the refined idea shall be tested for practicability and
 
 ***
 
-The Exploration Phase consists of:
-
+**The Exploration Phase consists of:**
+* User Story Mapping MVP 1
+* Architecture and Communication Behavior
+* Prototype walkthrough
+* Exploration Test Set Up
+* Mock Up
