@@ -1,4 +1,4 @@
-The elevator pitch was created to convince investors in a very fast way with numbers, facts and personality. It all about a clear communication of the essence of the product idea. So after all the other co-creation method we could define a final conclusion to sum up our idea of COOME.
+The elevator pitch was created to convince investors in a very fast way with financial facts and personality. It is all about a clear communication about the essence of the product idea. So, after all the other co-creation methods we could define a final conclusion to sum up our idea of COOME.
 
 **Elevator Pitch for COOME:**
 
