@@ -20,6 +20,9 @@ IoT architecture comprises a collection follows of:
 * business layers
 * IoT protocols
 
+In this use case, the _food processor, fridge, platform, mobiel phone_ and _Wlan_ are available as  Smart Objects.
+ 
+
 # IoT Architecture
 
 Because of the wide domain of internet objects, there is no single consensus on IoT architecture, which is universally agreed. The following graphic shows a general reference architecture according to Bauer.
@@ -34,6 +37,8 @@ For this use case, the overall view is not elaborated, but reduced to the 4-tier
 ![4-Tier-Architecture](https://user-images.githubusercontent.com/58443810/73257943-f818ed00-41c4-11ea-8936-de4a0cc9764a.png)
 
 Burhan et al. 2018 [Source](https://www.mdpi.com/1424-8220/18/9/2796/htm)
+
+The applied 4-Tier architecture can be found [here](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Prototype-walkthrough).
 
 # IoT Communication Protocols
 
