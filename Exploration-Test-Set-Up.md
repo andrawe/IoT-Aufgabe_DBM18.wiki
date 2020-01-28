@@ -6,7 +6,7 @@ The test will require certain items in a scenario that will ensure technical fun
 
 **The test scenario will be constructed as followed:**
 ![Test-Set-Up-02](https://user-images.githubusercontent.com/59762846/73275044-dc264300-41e6-11ea-9427-53b05e1e12b5.png)
-![Test-Set-Up-03](https://user-images.githubusercontent.com/59762846/73275045-dc264300-41e6-11ea-9d14-989d2e28b2e7.png)
+![Scenario 1](https://user-images.githubusercontent.com/59762846/73296826-bca11180-420a-11ea-9f98-02056ad8c7c8.jpg)
 ![Test-Set-Up-04](https://user-images.githubusercontent.com/59762846/73275046-dc264300-41e6-11ea-8056-ca10764ebfef.png)
 ![Test-Set-Up-05](https://user-images.githubusercontent.com/59762846/73275048-dc264300-41e6-11ea-9424-62f58f3226e0.png)
 ![Test-Set-Up-06](https://user-images.githubusercontent.com/59762846/73275049-dc264300-41e6-11ea-8dd4-dd9fbe555c1e.png)
