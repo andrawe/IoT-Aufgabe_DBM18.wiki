@@ -2,11 +2,12 @@ In order to conduct the experiment with our MVP, we need to think about our Expl
 The test will require certain items in a scenario that will ensure technical functionality. It is, however, not only important to ensure technical functionalities but also whether the realized solution fulfils the acceptance criteria.
 
 **For the test scenario following items are needed:**
-![Test-Set-Up-01](https://user-images.githubusercontent.com/59762846/73275042-db8dac80-41e6-11ea-84f5-30a6c88ee2e8.png)
+![Test-Set-Up-01](https://user-images.githubusercontent.com/59762846/73297329-ad6e9380-420b-11ea-87ed-bb9b0e226938.png)
 
 **The test scenario will be constructed as followed:**
-![Test-Set-Up-02](https://user-images.githubusercontent.com/59762846/73275044-dc264300-41e6-11ea-9427-53b05e1e12b5.png)
-![Scenario 1](https://user-images.githubusercontent.com/59762846/73296826-bca11180-420a-11ea-9f98-02056ad8c7c8.jpg)
-![Test-Set-Up-04](https://user-images.githubusercontent.com/59762846/73275046-dc264300-41e6-11ea-8056-ca10764ebfef.png)
-![Test-Set-Up-05](https://user-images.githubusercontent.com/59762846/73275048-dc264300-41e6-11ea-9424-62f58f3226e0.png)
-![Test-Set-Up-06](https://user-images.githubusercontent.com/59762846/73275049-dc264300-41e6-11ea-8dd4-dd9fbe555c1e.png)
+![Test-Set-Up-02](https://user-images.githubusercontent.com/59762846/73297330-ad6e9380-420b-11ea-97fa-809fc272e4f6.jpg)
+![Test-Set-Up-03](https://user-images.githubusercontent.com/59762846/73297331-ad6e9380-420b-11ea-99d7-bbcafb38ae8a.jpg)
+![Test-Set-Up-04](https://user-images.githubusercontent.com/59762846/73297332-ad6e9380-420b-11ea-886d-b2e6e396e488.jpg)
+![Test-Set-Up-05](https://user-images.githubusercontent.com/59762846/73297333-ad6e9380-420b-11ea-916c-395e3f9a3e33.png)
+![Test-Set-Up-06](https://user-images.githubusercontent.com/59762846/73297334-ad6e9380-420b-11ea-885b-90f924bc4162.png)
+
