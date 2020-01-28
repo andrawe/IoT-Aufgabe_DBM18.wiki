@@ -1,9 +1,5 @@
 During the Exploration phase we developed a MVP for COOME. In the Experimentation phase we want to confirm our MVP by conducting user tests. In order to do that we formulated hypotheses for what we expect. To test these hypotheses we need our test scenario, which all is based on our decision on which data we want to collect. The users match our persona profiles, which were developed in the Co-Creation phase.
 
-## Hypotheses
-1. The Coome helps users to save time during the cooking process the critical mass is being 70%. The hypothesis is confirmed when 70% of the interviewed users agree with this.
-1. Users are eating a more balanced and healthier diet when using the Coome regularly. The hypothesis is confirmed when 70% of the interviewed users agree with this.
-1. The Coome motivates people to eat at home more often rather than going to a fast food restaurant. The hypothesis is confirmed when 50% of the interviewed users agree with this.
 
 
 ## Data Collection
