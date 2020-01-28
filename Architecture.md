@@ -20,7 +20,7 @@ IoT architecture comprises a collection follows of:
 * business layers
 * IoT protocols
 
-In this use case, the _food processor, fridge, platform, mobiel phone_ and _Wlan_ are available as  Smart Objects.
+In this use case, the **food processor, fridge, platform, mobiel phone** and **Wlan** are available as  Smart Objects.
  
 
 # IoT Architecture
