@@ -25,7 +25,7 @@
  * [Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Hypotheses)
  * [Data](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data)
 
-#### [Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
+#### [Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Evaluation)
  * [Data Evaluation - Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data-Evaluation---Hypotheses)
  * [IoT Design Principles Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles-Evaluation)
  * [Next steps for future iterations](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Next-steps-for-future-iterations)
