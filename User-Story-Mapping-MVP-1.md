@@ -10,6 +10,8 @@ There are several definitions of an MVP (Minimum Viable Product). Jeff Patton de
 
 User Story Mapping is a method for software development. The basic idea is to develop the product along the customer's journey. Furthermore, this method helps the whole team to get a better and common understanding of the process and the product. Furthermore, story mapping also helps to avoid the risk of developing a product that has no value for the user. In the first step we created a user story. In the second step we thought about the user stories that we implement along the story.
 
+**This is our User Story Map:**
+
 ![User_Story_Coome](https://user-images.githubusercontent.com/59762846/73267725-e7bf3d00-41d9-11ea-9e06-090a308bb170.png)
 ## MVP and Iterations
 
