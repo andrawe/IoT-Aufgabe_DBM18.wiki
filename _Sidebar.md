@@ -5,7 +5,7 @@
 #### [IoT Design Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles)
 
 ## Iteration 1
-#### [[1] Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
+#### [Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
  * [Persona](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Persona)
  * [Value Proposition Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Proposition-Canvas)
  * [Value Driver](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Driver)
@@ -14,18 +14,18 @@
  * [Business Model Logic](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Business-Model-Logic)
  * [Elevator Pitch](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Elevator-Pitch)
 
-#### [[1] Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
+#### [Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Exploration)
  * [User Story Mapping MVP 1](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mapping-MVP-1)
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
  * [Prototype walkthrough](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Prototype-walkthrough)
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
  * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Up)
 
-#### [[1] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
+#### [Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
  * [Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Hypotheses)
  * [Data](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data)
 
-#### [[1] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
+#### [Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
  * [Data Evaluation - Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data-Evaluation---Hypotheses)
  * [IoT Design Principles Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles-Evaluation)
  * [Next steps for future iterations](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Next-steps-for-future-iterations)
