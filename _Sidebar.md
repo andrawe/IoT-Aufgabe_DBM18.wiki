@@ -21,7 +21,7 @@
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration)
  * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Up)
 
-#### [Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Experimentation
+#### [Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Experimentation)
  * [Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Hypotheses)
  * [Data](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data)
 
