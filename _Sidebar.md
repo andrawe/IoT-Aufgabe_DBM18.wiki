@@ -26,6 +26,8 @@
  * [Data](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data)
 
 #### [[1] Evaluation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Evaluation)
+ * [Data Evaluation - Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Data-Evaluation---Hypotheses)
+
 
 
 ## Video
