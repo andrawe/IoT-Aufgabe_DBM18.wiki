@@ -3,7 +3,7 @@ In the exploration phase the refined idea shall be tested for practicability and
 ***
 
 **The Exploration Phase consists of:**
-* User Story Mapping MVP 1
+* User Story Mapping & MVP
 * Architecture and Communication Behavior
 * Implemented dataflow and architecture
 * Exploration Test Set Up
