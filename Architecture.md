@@ -32,7 +32,7 @@ Because of the wide domain of internet objects, there is no single consensus on 
 
 Bauer et al. 2013 [Source](https://link.springer.com/chapter/10.1007/978-3-642-40403-0_7)
 
-For this use case, the overall view is not elaborated, but reduced to the 4-tier architecture. The next graphic shows the IoT Architecture with its different layers:
+For this use case, the overall view is not elaborated, but reduced to the 4-Tier architecture. The next graphic shows the IoT Architecture with its different layers:
 
 ![4-Tier-Architecture](https://user-images.githubusercontent.com/58443810/73257943-f818ed00-41c4-11ea-8936-de4a0cc9764a.png)
 
