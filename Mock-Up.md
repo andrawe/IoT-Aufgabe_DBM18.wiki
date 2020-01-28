@@ -1,4 +1,4 @@
-Before we started testing the COOME-concept, we developed mock-ups for the simulation process. In combination with the hardware setup for the test szenario a realistic setup for the testing could be created.
+Before we started testing the COOME-concept, we developed mock-ups for the simulation process. In combination with the hardware setup for the test scenario a realistic setup for the testing could be created.
 
 The COOME testing scenario covers two user interfaces who have to be presented.
 
