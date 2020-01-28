@@ -2,4 +2,4 @@ The elevator pitch was created to convince investors in a very fast way with fin
 
 **Elevator Pitch for COOME:**
 
-![Slide31](https://user-images.githubusercontent.com/59762846/73260489-4b416e80-41ca-11ea-9d87-365ea8ae0c12.png)
+![Evelator Pitch](https://user-images.githubusercontent.com/59762846/73290237-5f9f5e80-41fe-11ea-8d4a-763e8e9fb1c8.jpg)
