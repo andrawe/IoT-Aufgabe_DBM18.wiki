@@ -53,19 +53,19 @@ is an agreement under which the data transfer between two or more parties takes 
 
 **WI-FI**
 allows you to connect your devices (e.g. laptops & smartphones) to the Internet without cables
-Wölwer (2018)[Source](https://praxistipps.chip.de/was-ist-wifi-wlan-einfach-erklaert_41212)
+Wölwer (2018) [Source](https://praxistipps.chip.de/was-ist-wifi-wlan-einfach-erklaert_41212)
 
 **Bluetooth**
 is a special method of transmitting data over the radio. This eliminates the need for a cable connection between two devices. Bluetooth can transfer any kind of data, including music.
-Aschermann (2019)[Source](https://praxistipps.chip.de/was-ist-wifi-wlan-einfach-erklaert_41212)
+Aschermann (2019) [Source](https://praxistipps.chip.de/was-ist-wifi-wlan-einfach-erklaert_41212)
 
 **Satellite Communications**
 enable data to be sent and received anytime, anywhere, including on board ships, aircraft and remote regions with a lack of or poor Internet connectivity.
-Wutz [Source] (https://www.iis.fraunhofer.de/de/ff/kom/satkom.html)
+Wutz [Source](https://www.iis.fraunhofer.de/de/ff/kom/satkom.html)
 
 
 **NFC/RFID**
 NFC stands for Near Field  Communication and is based on radio-frequency identification (RFID) technology. Behind this is a radio technology that enables the communication of devices over a short distance to each other. The communication takes place contactless. The difference between the two techniques is the sending/receiving of data. While NFC allows both devices to send and receive data, RFID can only communicate in one direction.
-Kluczniok et al. (2018)[Source](https://www.netzwelt.de/nfc/index.html)
+Kluczniok et al. (2018) [Source](https://www.netzwelt.de/nfc/index.html)
 
 For this use case _WIFI_ and _internet_ is used.
