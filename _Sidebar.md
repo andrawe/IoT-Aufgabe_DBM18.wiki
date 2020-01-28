@@ -19,7 +19,7 @@
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
  * [Prototype walkthrough](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Prototype-walkthrough)
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
- * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Ups)
+ * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Up)
 
 #### [[1] Experimentation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Experimentation)
  * [Hypotheses](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Hypotheses)
