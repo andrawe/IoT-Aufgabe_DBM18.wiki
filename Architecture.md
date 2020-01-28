@@ -48,7 +48,7 @@ To present the IoT architecture overall, the theoretical basics of protocols for
 
 Educba [Source](https://www.educba.com/iot-communication-protocol/)
 
-**Coomunication protocols:**
+**Communication protocols:**
 is an agreement under which the data transfer between two or more parties takes place.
 
 **WI-FI**
