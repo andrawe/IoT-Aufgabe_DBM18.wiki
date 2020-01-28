@@ -1,6 +1,6 @@
 ## Introduction
 #### [IoT-Project overview](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Project-Overview)
-#### [Oranization](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Organization)
+#### [Organization](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Organization)
 #### [Living Lab Method](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Living-Lab-Method)
 #### [IoT Design Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles)
 
