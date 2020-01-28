@@ -12,23 +12,23 @@ There are several definitions of an MVP (Minimum Viable Product). Jeff Patton de
 
 ![MVP](https://user-images.githubusercontent.com/58443810/72641870-69f26a80-396b-11ea-83a0-ffbd0ad3b3fb.png)
 
-## MVP Iteration 1
+## MVP and Iterations
 
-Based on the User Story Map, the minimum range of functions was set. This was defined on the basis of the minimum number of functions, which already provide value for the added value. Related to the idea: to get a meal through a replicator experience.
-To enable this scope, we need the following functions:
+Based on the User Story Map, the minimum range of functions was set. The basic functions that already provided an added value for the user were added.  The main goal of our concept: to deliver a meal through a replicator experience. To enable this scope, we need the following functions:
+* Grocery supply planning 
+* Shopping groceries
+* Cooking
+* Feedback 
 
-* Account creation
-* Select recipe
-* Choose mealtime
+The aim of the **Grocery supply planning epic** is to enable the user to sign up to the platform, check what is in the fridge, provide recipes recommendations and an automated grocery list. This can only be delivered, with the analysis engine report and the image recognition of the smart fridge. The recipe recommendations are in the MVP just a basic search of a recipe in the database or a recommendation based on what is left in the fridge, again based on the analytics report. The automated grocery list is also based on this report and can be edited by the user. 
 
-With these functions we can realize the login of the user and an assignment to his profile. When implementing these features, we deliver a personalized experience for the user. He gets his personalized meal based on his preferences and ingredients. He no longer has to choose a recipe manually and compare it with his ingredients.
+The aim of the **Shopping groceries epic** is to enable the user to approve the grocery list and to place the food supply order. Also, it allows the user to receive a notification when the delivery is done. 
 
-We haven't considered some features for the MVP because they can be implemented in additional iterations and are not essential value-added functions for the user. To these functions  are released as follows:
+The **Cooking epic** is all about the cooking guide for the user in a way that they are always informed and has all the control of the cooking process.
 
-**Release 2**: Username and password creation, Categories, Set quantity for recipe, Set quantity for timer, Set “Stars”
+The last epic, the **feedback epic** was not taken into account during the MVP.
+We haven't considered some features for the MVP because they can be implemented in additional iterations and are not essential value-added functions for the user. To these functions are released as follows:
 
-**Release 3**: Update name and email, Searchbar, Add to “Pot”, Comment
+**Release 2:** Set up profile, received recipes based on personal details, browse recipes by category, pay on delivery or credit card and get a notification on delivery status. The option of providing feedback is also considered during this release.
 
-**Release 4**: Forgot password, add payment information, answer comments
-
-In other releases, we plan to implement a help desk, a video with an FAQ, and a chatbot that answers frequently asked questions.
+In other releases, we plan to implement  a partnership with a smart watcher provider, with Paypal and all in all expand the digital services of our platform.
