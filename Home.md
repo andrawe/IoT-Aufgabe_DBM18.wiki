@@ -8,7 +8,7 @@ Digital Business Management. For this reason, we had different courses involving
 
 ## Procedure
 
-We worked with the Living Lab Method consists of four phases:
+We worked with the Living Lab Method consisting of four phases:
 
 * Co-Creation
 * Exploration
