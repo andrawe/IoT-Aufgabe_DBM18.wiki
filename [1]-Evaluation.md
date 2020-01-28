@@ -3,6 +3,7 @@ In the Evaluation phase we want to describe possible results from the Experiment
 **Possible lessons learnt from experimentation phase:**
 * App analysis will show us the hard facts
 * User recordings as well as questionnaire will give us the subjective value of the Platform
+***
 
 **The Evaluation phase consists of:**
 * Data Evaluation - Hypotheses
