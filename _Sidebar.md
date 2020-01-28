@@ -5,7 +5,7 @@
 #### [IoT Design Principles](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/IoT-Design-Principles)
 
 ## Iteration 1
-#### [Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/%5B1%5D-Co-Creation)
+#### [Co Creation](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Co-Creation)
  * [Persona](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Persona)
  * [Value Proposition Canvas](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Proposition-Canvas)
  * [Value Driver](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Value-Driver)
