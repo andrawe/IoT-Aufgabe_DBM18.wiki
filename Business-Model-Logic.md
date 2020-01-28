@@ -8,7 +8,7 @@ The main goal of our IoT solution is to overcome as many media disruptions as po
 * Write a shopping list
 * Remembering what the fridge still contains
 * Shopping in the supermarket
-* Follow the the steps in the recipe during cooking (When happens what, timing, etc.)
+* Follow the steps in the recipe during cooking (When happens what, timing, etc.)
 * Preparing the ingredients
 * Preparing the cooking process (preheat the oven)
 * Time lag between coming home and eating
