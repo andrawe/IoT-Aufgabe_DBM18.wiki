@@ -2,7 +2,7 @@
 
 _COOME helps users to save time during the cooking process the critical mass is being 70%. The hypothesis is confirmed when 70% of the interviewed users agree with this._
 
-We except the hypothesis to be confirmed. The users might rather save time during the cooking process. Nevertheless, the cooking time of the ingredients (e.g. Pasta) remains the same even if COOME is used, but the users save time concerning the preparation and supervising of the cooking. Consequently, cooking the dish still takes some time but the users do not perceive the time lag between choosing the recipe and actually eating.
+We expect the hypothesis to be confirmed. The users might rather save time during the cooking process. Nevertheless, the cooking time of the ingredients (e.g. Pasta) remains the same even if COOME is used, but the users save time concerning the preparation and supervising the cooking. Consequently, cooking the dish still takes some time but the users do not perceive the time lag between choosing the recipe and actually eating.
 To evaluate this hypothesis the questionnaires are the most important data to analyse. Additionally, possible disruptions and smoothness of the App might also be an important indicator why the users might not feel, that COOME saves time during the cooking process. However, how often the App is used might be also important, because only users that use the App can be opiniated about the increased efficiency of cooking process when COOME is used. 
 
 ## Hypothesis 2:
