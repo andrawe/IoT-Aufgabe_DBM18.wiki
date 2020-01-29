@@ -1,6 +1,6 @@
-In order to apply the 4-tier architecture, the data flow was first mapped. By mapping the data flow, the transfer of data from a measuring instrument to a memory or an evaluation device is understood without manual activity. 
+In order to apply the 4-Tier architecture, the data flow was first mapped. By mapping the data flow, the transfer of data from a measuring instrument to a memory or an evaluation device is understood without manual activity. 
 
-## Dataflow
+## Data flow
 ![Data Flow](https://user-images.githubusercontent.com/58443810/73267162-bdb94b00-41d8-11ea-8b71-b6d3613b495a.png)
 
 The image describes the data flow divided into four areas. Things, local network, internet and backend. The smart fridge, mobile appliance and food processor represent the area of Things. These are connected to the router via Wi-Fi. The router is connected to the backend via the internet. For example, the backend can be the IBM cloud.
