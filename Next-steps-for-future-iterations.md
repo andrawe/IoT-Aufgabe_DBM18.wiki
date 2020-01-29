@@ -1,6 +1,6 @@
 The aim of the evaluation phase is to improve the service or the product with the results of the experimental phase. The main identified issues which might be solved in the next iteration are:
 
-* **COOME needs to motivate the user to eat more balanced and healthy:** This issue could be solved by integrating a digital assistant, e.g. Amazon's Alexa, to our IoT Platform. The digital assistant can remind the user to choose a delicious recipe every day. Additionally, the feature how to choose recipes could be enhanced by offering diet plans as an additional service.
+* **COOME needs to motivate the user to eat more balanced and healthier:** This issue could be solved by integrating a digital assistant, e.g. Amazon's Alexa, to our IoT Platform. The digital assistant can remind the user to choose a delicious recipe every day. Additionally, the feature how to choose recipes could be enhanced by offering diet plans as an additional service.
 
 * **COOME should adjust the size of the dish depending on the user's energy consumption:** This issue could be solved by connecting a smart watch to the IoT Platform. In order to adjust the meal size, COOME can retrieve information about the user's energy consumption regularly and decide on the suitable meal size every day.
 
