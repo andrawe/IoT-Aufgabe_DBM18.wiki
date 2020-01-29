@@ -5,7 +5,7 @@ In order to test our hypotheses, we will conduct user tests over a time period o
 Users, early adopters, are testing the COOME at home for two weeks. As COOME is supposed to relief the cooking process in our users’ daily lives, it is important to us to test COOME in a real-life situation. In this case, this real-life situation is the kitchen in our users’ homes, as laid out under Exploration Set Up.
 
 ## How is the data collected?
-We decided analyse the App and various key performance indicators of it. Additionally, we will ask the users to record information about the usage of COOME, as well as to answer a questionnaire on the perception of the added value of COOME at the end of the test phase.
+We decided to analyse the App and diverse KPIs of it. Additionally, we will ask the users to record information about their usage of COOME, as well as to answer a questionnaire on the perception of the added value of COOME at the end of the test phase.
 
 ## Which Data is collected?
 
