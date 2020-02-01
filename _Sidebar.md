@@ -17,7 +17,7 @@
 #### [Exploration](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration)
  * [User Story Mapping & MVP](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/User-Story-Mapping-&-MVP)
  * [Architecture and Communication Behavior](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Architecture)
- * [Implemented Dataflow and Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Implemented-Dataflow-and-Architecture)
+ * [Implemented Dataflow and Architecture](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Implemented-Data-flow-and-Architecture)
  * [Exploration Test Set Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Exploration-Test-Set-Up)
  * [Mock Up](https://github.com/andrawe/IoT-Aufgabe_DBM18/wiki/Mock-Up)
 
